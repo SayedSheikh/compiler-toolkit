@@ -1,0 +1,1 @@
+npx shadcn@latest add "https://v0.dev/chat/b/b_6244XZYmDrS?token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..ddRJHJSXrRTyklrt.XPlA1luaNUr5XWdshg9wKR5-ctDMe6bx4RUzW2COP9LJPujrcns57Rr_mE8.hxsmm3s8ElTRInVJVR2Zfw"
